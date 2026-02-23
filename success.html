@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Téléchargement - Guide d'Astrologie</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --cosmic-black: #0B0F1A;
+            --gold: #C6A85C;
+            --white: #EDEDED;
+            --white-soft: #D1D1D1;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--cosmic-black);
+            color: var(--white);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .success-container {
+            max-width: 600px;
+            background: rgba(42, 49, 66, 0.6);
+            backdrop-filter: blur(20px);
+            border: 2px solid var(--gold);
+            border-radius: 25px;
+            padding: 60px 40px;
+        }
+
+        .success-icon {
+            font-size: 4rem;
+            color: var(--gold);
+            margin-bottom: 30px;
+        }
+
+        .success-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 400;
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .success-text {
+            font-size: 1.1rem;
+            color: var(--white-soft);
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .download-btn {
+            background: linear-gradient(135deg, var(--gold) 0%, #D4B76A 100%);
+            color: var(--cosmic-black);
+            padding: 20px 40px;
+            border: none;
+            border-radius: 100px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(198, 168, 92, 0.3);
+        }
+
+        .support-text {
+            font-size: 0.9rem;
+            color: var(--white-soft);
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="success-container">
+        <div class="success-icon">✓</div>
+        <h1 class="success-title">Paiement confirmé</h1>
+        <p class="success-text">
+            Merci pour votre achat ! Votre guide "Votre Thème Natal Révélé" est prêt à télécharger.
+        </p>
+        
+        <a href="/guide-astrologie-complet.pdf" class="download-btn" download>
+            Télécharger le Guide
+        </a>
+        
+        <p class="support-text">
+            Un email de confirmation a été envoyé avec le lien de téléchargement.<br>
+            Problème ? Contactez-nous : support@votredomaine.com
+        </p>
+    </div>
+</body>
+</html>
