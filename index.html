@@ -551,34 +551,39 @@
             backdrop-filter: blur(20px);
             border: 1px solid var(--gold);
             border-radius: 15px;
-            padding: 15px;
+            padding: 15px 20px;
             z-index: 1000;
-            min-width: 200px;
-            max-width: 220px;
+            min-width: 240px;
+            max-width: 260px;
         }
 
         .proof-stats {
             display: flex;
-            justify-content: space-between;
+            justify-content: space-around;
+            gap: 15px;
             margin-bottom: 15px;
         }
 
         .proof-stat {
             text-align: center;
+            flex: 1;
+            min-width: 0;
         }
 
         .proof-number {
-            font-size: 1.2rem;
+            font-size: 1.1rem;
             font-weight: 700;
             color: var(--gold);
             display: block;
+            white-space: nowrap;
         }
 
         .proof-label {
-            font-size: 0.7rem;
+            font-size: 0.65rem;
             color: var(--white-muted);
             text-transform: uppercase;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.3px;
+            white-space: nowrap;
         }
 
         .proof-testimonial {
@@ -598,6 +603,22 @@
 
             .hero {
                 padding: 0 20px;
+                min-height: auto;
+                padding-top: 60px;
+                padding-bottom: 40px;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .hero-cta {
+                padding: 16px 35px;
+                font-size: 0.9rem;
             }
 
             .before-after {
@@ -610,13 +631,29 @@
             }
 
             .social-proof-float {
-                position: static;
-                margin: 30px 20px;
+                position: fixed;
+                top: auto;
+                bottom: 20px;
+                left: 50%;
+                transform: translateX(-50%);
+                right: auto;
+                margin: 0;
+                min-width: 280px;
+                max-width: 90%;
             }
 
             .proof-stats {
-                flex-direction: column;
+                flex-direction: row;
                 gap: 10px;
+                justify-content: space-around;
+            }
+
+            .proof-stat {
+                flex: 1;
+            }
+
+            .proof-testimonial {
+                display: none;
             }
 
             .curiosity-section,
@@ -625,7 +662,79 @@
             .proof-section,
             .pricing-section,
             .faq-section {
-                padding: 80px 20px;
+                padding: 60px 20px;
+            }
+
+            .curiosity-hook {
+                font-size: 1.5rem;
+            }
+
+            .curiosity-text {
+                font-size: 1rem;
+            }
+
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .content-card {
+                padding: 30px 20px;
+            }
+
+            .transformation-title {
+                font-size: 1.8rem;
+            }
+
+            .state {
+                padding: 25px;
+                min-height: auto;
+            }
+
+            .pricing-card {
+                padding: 35px 25px;
+            }
+
+            .current-price {
+                font-size: 3rem;
+            }
+
+            .faq-title {
+                font-size: 1.8rem;
+                margin-bottom: 50px;
+            }
+
+            .faq-question {
+                font-size: 1rem;
+                padding: 20px;
+            }
+
+            .faq-answer {
+                padding: 0 20px 20px;
+            }
+        }
+
+        /* Small mobile */
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.7rem;
+            }
+
+            .hero-badge {
+                font-size: 0.65rem;
+                padding: 6px 15px;
+            }
+
+            .social-proof-float {
+                min-width: 260px;
+                padding: 12px 15px;
+            }
+
+            .proof-number {
+                font-size: 1rem;
+            }
+
+            .proof-label {
+                font-size: 0.6rem;
             }
         }
 
